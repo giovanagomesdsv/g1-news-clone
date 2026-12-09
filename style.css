@@ -11,7 +11,7 @@
 .nav-principal {
     display: flex;
     height: 3rem;
-    background-color: #f5f5f5;
+    background-color: #f1f1f1;
     padding: 0 1rem;
     align-items: stretch;
 }
@@ -21,15 +21,18 @@
     justify-content: center;
     align-items: center;
 }
+
 .logo h1 {
     font-size: 1rem;
     color: #5b6af1;
     cursor: pointer;
     margin: .5rem;
 }
+
 .logo h1 a {
     color: #5b6af1;
 }
+
 .logo h1>a:hover {
     color: #808cf1;
 }
@@ -39,18 +42,21 @@
     align-items: stretch;
     list-style: none;
 }
+
 .nav-principal ul li {
     display: flex;
     border-left: 1px solid #ccc;
     position: relative;
     border-left: none;
 }
+
 .nav-principal ul li::before {
     content: "";
     position: absolute;
     left: 0;
     top: 50%;
-    height: .5rem; /* ajuste o comprimento da linha */
+    height: .5rem;
+    /* ajuste o comprimento da linha */
     border-left: 1px solid #ccc;
     transform: translateY(-50%);
 }
@@ -67,6 +73,7 @@
     color: #ac1f32;
     border-top: 2px solid transparent;
 }
+
 .nav-principal ul li a.g1:hover {
     border-top-color: #ac1f32;
 }
@@ -75,6 +82,7 @@
     color: #1fac1f;
     border-top: 2px solid transparent;
 }
+
 .nav-principal ul li a.ge:hover {
     border-top-color: #1fac1f;
 }
@@ -83,6 +91,7 @@
     color: #ff6600;
     border-top: 2px solid transparent;
 }
+
 .nav-principal ul li a.gshow:hover {
     border-top-color: #ff6600;
 }
@@ -91,6 +100,7 @@
     color: #ff0000;
     border-top: 2px solid transparent;
 }
+
 .nav-principal ul li a.globoplay:hover {
     border-top-color: #ff0000;
 }
@@ -99,6 +109,7 @@
     color: #3e4394;
     border-top: 2px solid transparent;
 }
+
 .nav-principal ul li a.oglobo:hover {
     border-top-color: #3e4394;
 }
@@ -113,18 +124,171 @@
     color: #555555;
     cursor: pointer;
 }
+
 .nav-principal .todos-sites a:visited {
     color: #555;
 }
-.nav-principal .todos-sites a:hover p{
+
+.nav-principal .todos-sites a:hover p {
     border-bottom: 1px solid #555555;
 }
+
 .nav-principal .todos-sites::before {
     content: "";
     position: absolute;
     left: 0;
     top: 50%;
-    height: .5rem; /* ajuste o comprimento da linha */
+    height: .5rem;
+    /* ajuste o comprimento da linha */
     border-left: 1px solid #ccc;
     transform: translateY(-50%);
+}
+
+/* header principal */
+.header-principal {
+    width: 100%;
+    height: 7rem;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-principal>.header-principal-topo {
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    padding: 0 10%;
+}
+
+.header-principal>.header-principal-topo>div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-principal>.header-principal-topo>div:nth-child(1),
+.header-principal>.header-principal-topo>div:nth-child(3) {
+    width: 25%;
+}
+
+.header-principal>.header-principal-topo>.topo-menu {
+    display: absolute;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-principal>.header-principal-topo>.topo-menu>div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    font-weight: 600;
+}
+
+.header-principal>.header-principal-topo>.topo-menu>div>i {
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.header-principal>.header-principal-topo>.topo-menu>div>input[type="text"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid transparent;
+    outline: none;
+    font-weight: 600;
+    padding: 0.5rem;
+    transition: border-bottom 0.3s ease;
+}
+
+.header-principal>.header-principal-topo>.topo-menu>div>input[type="text"]:focus {
+    border-bottom: 1px solid #000000;
+}
+
+input::placeholder {
+    color: #000000;
+    font-size: 1rem;
+    opacity: 1;
+}
+
+.header-principal>.header-principal-topo>.topo-menu>div>input[type="text"]::placeholder {
+    color: #000000;
+}
+
+.header-principal>nav {
+    background-color: #5c5c5c;
+    height: 30%;
+    display: flex;
+    align-items: center;
+}
+
+.header-principal>.header-principal-topo>.topo-logo {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-principal>.header-principal-topo>.topo-logo>h2 {
+    position: relative;
+    font-size: 3rem;
+    font-weight: 800;
+    padding: 0 1rem;
+    color: #000000;
+    border-right: none;
+}
+
+.header-principal>.header-principal-topo>.topo-logo>h2::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    border-right: 1px solid #dbdbdb;
+}
+
+.header-principal>.header-principal-topo>.topo-logo>h3 {
+    font-size: 1.5rem;
+    padding: 0 1rem;
+    color: #000000;
+}
+
+.header-principal>.header-principal-topo>.topo-entrar>i {
+    font-size: 1.5rem;
+    padding: 0 1rem;
+    color: #000000;
+}
+
+.header-principal>.header-principal-topo>.topo-entrar>p {
+    font-weight: 600;
+}
+
+.header-principal>nav ul {
+    height: 50%;
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.header-principal>nav ul li a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* primeiro anuncio */
+aside.anuncio1 {
+    width: 100%;
+    height: 18rem;
+    padding: 1rem;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+}
+
+aside.anuncio1 img {
+    width: 80%;
+    height: 100%;
 }
