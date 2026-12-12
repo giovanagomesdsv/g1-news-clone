@@ -228,7 +228,6 @@ input::placeholder {
     align-items: center;
     justify-content: center;
 }
-
 .header-principal>.header-principal-topo>.topo-logo>h2 {
     position: relative;
     font-size: 3rem;
@@ -237,7 +236,6 @@ input::placeholder {
     color: #000000;
     border-right: none;
 }
-
 .header-principal>.header-principal-topo>.topo-logo>h2::after {
     content: "";
     position: absolute;
@@ -246,7 +244,6 @@ input::placeholder {
     height: 60%;
     border-right: 1px solid #dbdbdb;
 }
-
 .header-principal>.header-principal-topo>.topo-logo>h3 {
     font-size: 1.5rem;
     padding: 0 1rem;
@@ -258,7 +255,6 @@ input::placeholder {
     padding: 0 1rem;
     color: #000000;
 }
-
 .header-principal>.header-principal-topo>.topo-entrar>p {
     font-weight: 600;
 }
@@ -272,7 +268,6 @@ input::placeholder {
     align-items: center;
     justify-content: space-around;
 }
-
 .header-principal>nav ul li a {
     color: #ffffff;
     font-weight: bold;
@@ -287,8 +282,61 @@ aside.anuncio1 {
     display: flex;
     justify-content: center;
 }
-
 aside.anuncio1 img {
     width: 80%;
     height: 100%;
+}
+
+/* corpo */
+main {
+    width: 70%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+article#noticia {
+    border: 1px solid red
+}
+article#noticia .noticia-titulo {
+    margin: 1rem;
+    margin-top: 2rem
+}
+article#noticia .noticia-titulo h1{
+    font-size: 3.5rem;
+}
+article#noticia .noticia-titulo p{
+    margin: 1rem 0;
+    font-size: 1.25rem;
+    color: #555555;
+}
+article#noticia .noticia-titulo .noticia-referencia{
+    padding: 1rem 0;   
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+article#noticia .noticia-titulo .noticia-referencia address{
+    font-weight: bold;
+    color: #555555;  
+}
+article#noticia .noticia-titulo .noticia-referencia address>a{
+    color: #248f7d; 
+}
+article#noticia .noticia-titulo .noticia-referencia small{
+    font-size: 0.75rem;
+    color: #555555;
+}
+
+/* primeira imagem */
+section.noticia-imagem1 {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    
+}
+section.noticia-imagem1 img{
+    width: 100%;
+}
+section.noticia-imagem1 small{
+   color: #555555;
 }
